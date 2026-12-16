@@ -9,12 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [20261216] - 2026-12-16
+
 - ### Field Group Removal
+
   Removal of Field Group information from the collection grid view display as it's not needed to make the collections work properly.
-  
+
   theme => https://github.com/CuBoulder/tiamat-theme/pull/1900
   custom entities => https://github.com/CuBoulder/tiamat-custom-entities/pull/251
----
+
+***
 
 ## [20261022] - 2026-10-22
 
@@ -1427,7 +1431,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ***
 
-[unreleased]: https://github.com/CuBoulder/tiamat-custom-entities/compare/20261022...HEAD
+[unreleased]: https://github.com/CuBoulder/tiamat-custom-entities/compare/20261216...HEAD
+[20261216]: https://github.com/CuBoulder/tiamat-custom-entities/compare/20261022...20261216
 [20261022]: https://github.com/CuBoulder/tiamat-custom-entities/compare/20261014...20261022
 [20261014]: https://github.com/CuBoulder/tiamat-custom-entities/compare/20261007...20261014
 [20261007]: https://github.com/CuBoulder/tiamat-custom-entities/compare/20260729...20261007
